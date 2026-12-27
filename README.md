@@ -115,4 +115,4 @@ npm run dev
 ```
 
 The platform is accessible locally at `http://localhost:3000/`.
-
+The platform is accessible globally at https://aditya-l1-solar-intelligence-platform.onrender.com/.
